@@ -1,3 +1,8 @@
+=======================================
+!! THIS PORT IS CURRENTLY UNFINISHED !!
+=======================================
+IT WILL NOT WORK YET. DO NOT TRY TO USE IT.
+
 ===================================
 PDF417 barcode generator for Python
 ===================================
