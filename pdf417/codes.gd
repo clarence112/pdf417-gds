@@ -1,3 +1,6 @@
+class_name PDF417_Codes
+extends RefCounted
+
 # Converts high-level (base 929) code words into low-level code words (binary
 # patterns for drawing the bar code).
 const CODES:Array[PackedInt32Array] = [
