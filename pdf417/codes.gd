@@ -1,3 +1,4 @@
+@tool
 class_name PDF417_Codes
 extends RefCounted
 
@@ -364,7 +365,7 @@ const CODES:Array[PackedInt32Array] = [
 ]
 
 ## Maps high-level code words to low level code words.
-func map_code_word(table:int, word:int) -> int:
+static func map_code_word(table:int, word:int) -> int:
 	assert((0 <= table) and (table <= 2), "table must be between 0 and 2, given: %s" % table)
 	assert((0 <= word) and (word <= 929), "word must be between 0 and 929, given: %s" % word)
 

@@ -1,3 +1,4 @@
+@tool
 class_name PDF417_Data
 extends RefCounted
 # Text encoder submodes
