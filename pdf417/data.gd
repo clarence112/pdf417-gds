@@ -153,10 +153,10 @@ const SWITCH_CODES = {
 
 
 class Submode extends RefCounted:
-	var UPPER := PDF417_Data.UPPER
-	var LOWER := PDF417_Data.LOWER
-	var MIXED := PDF417_Data.MIXED
-	var PUNCT := PDF417_Data.PUNCT
+	static var UPPER := PDF417_Data.UPPER
+	static var LOWER := PDF417_Data.LOWER
+	static var MIXED := PDF417_Data.MIXED
+	static var PUNCT := PDF417_Data.PUNCT
 
 
 # Reed solomon error correction factors, per level 0-8

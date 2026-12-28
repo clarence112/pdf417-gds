@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dyyr3eqcu334d"]
+
+[ext_resource type="Script" uid="uid://nuiw0xg1x113" path="res://addons/pdf417-gds/tests/test_compaction.gd" id="1_ghlra"]
+
+[node name="Node" type="Node" unique_id=348722985]
+script = ExtResource("1_ghlra")
